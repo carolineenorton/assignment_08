@@ -1,12 +1,5 @@
-Write your reflection here.
+I learned how to use GeoPandas to perform spatial joins and create choropleth maps to visualize customer behavior. The most challenging part was developing the rule-based classifier. Adjusting distance and detour thresholds improved my agreement for “other” from 0% to 77.5%. I would like more practice determining appropriate classification thresholds and understanding how they affect each category.
 
-See reflection.md for what makes a good reflection — be specific, use the
-terminology from this assignment (heatmap, violin plot, interactive chart, hover,
-Folium marker, popup, choropleth, GeoJSON, polygon, spatial join,
-point-in-polygon, coordinate reference system, projection, centroid, haversine
-distance, feature engineering, rule-based classification, validation set,
-agreement, anchor, site score), and make it actionable.
+The “where members live” map is misleading because customers often purchase coffee near work or during their commute. Using anchor ZIP codes revealed that 13057 had the highest site score, with 3,900 anchored visits and a distance of 8.82 km from the nearest Salt City Coffee location.
 
-Two questions to answer along the way:
-- Why does the "where members live" map point to the wrong place?
-- What can't this data tell you? (Think about the members who live in Clay.)
+One limitation is that the data only reflects existing purchases. Since Clay has no Salt City Coffee location, we cannot determine how often members would purchase coffee there if one opened. A customer survey could help estimate this potential demand.
