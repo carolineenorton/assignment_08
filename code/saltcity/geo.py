@@ -68,6 +68,8 @@ def points_in_zips(frame: pd.DataFrame, lat: str, lon: str,
         predicate="within"
     )
 
+    joined = joined[~joined.index.duplicated(keep="first")]
+
     return joined["zip"].reindex(frame.index)
 
 
