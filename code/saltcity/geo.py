@@ -86,8 +86,15 @@ def add_zips(customers: pd.DataFrame, zips: gpd.GeoDataFrame) -> pd.DataFrame:
       `work_zip` the same with the work columns.
     """
     customers_copy = customers.copy()
-    customers_copy["home_zip"] = points_in_zips(customers_copy, "home_lat", "home_lon", zips)
-    customers_copy["work_zip"] = points_in_zips(customers_copy, "work_lat", "work_lon", zips)
+
+    customers_copy["home_zip"] = points_in_zips(
+        customers_copy, "home_lat", "home_lon", zips
+    )
+
+    customers_copy["work_zip"] = points_in_zips(
+        customers_copy, "work_lat", "work_lon", zips
+    )
+
     return customers_copy
 
 
